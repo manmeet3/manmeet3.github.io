@@ -1,5 +1,5 @@
 export const SITE = {
-  website: "http://singhmanmeet.com/", // replace this with your deployed domain
+  website: "https://singhmanmeet.com/", // replace this with your deployed domain
   author: "Manmeet Singh Heran",
   profile: "https://satnaing.dev/",
   desc: "A minimal, responsive and SEO-friendly Astro blog theme.",
