@@ -10,7 +10,7 @@ tags:
   - general
   - neuroscience
   - physiology
-description: Thoughts on how form and function are linked across species. Written summer 2016
+description: A review survey paper on the theory of the learnable and cortical learning.
 ---
 Linked is a review survey paper I wrote during my senior year of college.
 

@@ -1,10 +1,10 @@
 export const SITE = {
-  website: "https://singhmanmeet.com/", // replace this with your deployed domain
+  website: "https://singhmanmeet.com/",
   author: "Manmeet Singh Heran",
-  profile: "https://satnaing.dev/",
-  desc: "A minimal, responsive and SEO-friendly Astro blog theme.",
-  title: "Home",
-  ogImage: "astropaper-og.jpg",
+  profile: "https://singhmanmeet.com/",
+  desc: "Manmeet's personal page",
+  title: "Manmeet Singh Heran",
+  ogImage: "",
   lightAndDarkMode: true,
   postPerIndex: 4,
   postPerPage: 4,
@@ -14,10 +14,10 @@ export const SITE = {
   editPost: {
     enabled: true,
     text: "Edit page",
-    url: "https://github.com/manmeet3/singhmanmeet_2.0/edit/main/",
+    url: "https://github.com/manmeet3/manmeet3.github.io/edit/main/",
   },
   dynamicOgImage: true,
   dir: "ltr", // "rtl" | "auto"
   lang: "en", // html lang code. Set this empty and default will be "en"
-  timezone: "Asia/Bangkok", // Default global timezone (IANA format) https://en.wikipedia.org/wiki/List_of_tz_database_time_zones
+  timezone: "America/Los_Angeles", // Default global timezone (IANA format) https://en.wikipedia.org/wiki/List_of_tz_database_time_zones
 } as const;

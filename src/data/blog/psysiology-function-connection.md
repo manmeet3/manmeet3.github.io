@@ -3,7 +3,7 @@ author: Manmeet Singh
 pubDatetime: 2016-09-11T00:00:00Z
 # modDatetime: 2024-01-01T00:00:00Z  # uncomment if you edited the post after publishing
 title: Regarding human physiology, form and function
-slug: post-title-here
+slug: physiology-form-function
 featured: false
 draft: false
 tags:
@@ -13,7 +13,6 @@ tags:
 description: Thoughts on how form and function are linked across species. Written summer 2016
 ---
 
-<!-- Paste your post content here (Markdown) -->
 *This is a run-on post containing much of what I have been thinking about this summer while attempting to re-engineer myself to become a better version of how I currently stand.*
 
 ## Personal Context: Tension and Perception
@@ -37,7 +36,7 @@ Human intelligence is essentially an extension of these same neural circuits, ju
 - Wikipedia: [here](https://en.wikipedia.org/wiki/Lateralization_of_brain_function) Wikipedia link for broad overview on lateralization
 - Frontiers in Psychology: [here](https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2014.00552/full) outlines various ways in which brain lateralization is measured
 
-[![Brain Tasks](/images/braintasks.jpg)](/posts/my-post)
+![Brain Tasks](/images/braintasks.jpg)
 
 ## The Power of Two (Dichotomy)
 The concept of division into two parts is a fundamental biological and physical principle:
